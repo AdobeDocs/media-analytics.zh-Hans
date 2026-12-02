@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # 内容区段
@@ -34,7 +34,7 @@ ht-degree: 6%
 | 报告系统 | 来源 |
 | --- | --- |
 | Adobe Analytics | 启用[[!UICONTROL 媒体核心]](/help/reporting/setup/analytics-reporting.md)后，自动从上下文数据`a.media.segment`收集。 |
-| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/data-types/session-details-reporting) |
+| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/session-details-reporting) |
 | 数据馈送 | `videosegment`, `post_videosegment` |
 | Audience Manager | `c_contextdata.a.media.segment` |
 
@@ -44,4 +44,4 @@ ht-degree: 6%
 
 ## 维度项目
 
-每个项目都是一个字符串范围，它涵盖了会话期间所看到的播放头值（例如，`[0-5]`、`[5-10]`、`[10-15]`）。 粒度固定为5分钟。
+每个项目都是一个字符串范围，其范围为在播放会话期间看到的最小和最大播放头值。
